@@ -1,0 +1,21 @@
+# Android / Gradle
+*.iml
+.gradle/
+build/
+local.properties
+.cxx/
+captures/
+.externalNativeBuild/
+
+# IDE
+.idea/
+*.hprof
+
+# Python prototype
+prototype/__pycache__/
+prototype/out/
+*.pyc
+.pytest_cache/
+
+# Scratch outputs
+*.counted.png
